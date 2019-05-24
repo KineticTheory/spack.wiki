@@ -110,4 +110,19 @@ compilers:
       fc: /usr/bin/gfortran
     spec: gcc@4.8.5
     target: aarch64
+- compiler:
+    environment: {}
+    extra_rpaths: []
+    flags:
+      -stdlib=libc++: null
+    modules:
+    - llvm/6.0.0
+    operating_system: rhel7
+    paths:
+      cc: /scratch/vendors/spack.20180425/opt/spack/linux-rhel7-x86_64/gcc-4.8.5/llvm-6.0.0-qtihyueuqp7m7meo6lq26yne5f7qoech/bin/clang
+      cxx: /scratch/vendors/spack.20180425/opt/spack/linux-rhel7-x86_64/gcc-4.8.5/llvm-6.0.0-qtihyueuqp7m7meo6lq26yne5f7qoech/bin/clang++
+      f77: /bin/gfortran
+      fc: /bin/gfortran
+    spec: clang@6.0.0
+    target: x86_64
 ```
