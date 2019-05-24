@@ -1,7 +1,7 @@
 ```
 packages:
   boost:
-    variants: +mpi
+    variants: [+mpi]
   cairo:
     variants: [+X]
   cgns:
@@ -21,10 +21,12 @@ packages:
 #    paths:
 #      curl@7.29.0: /
 #    buildable: False
+  graphviz:
+    variants: [+pangocairo]
   gtkplus:
     variants: [+X]
   hdf5:
-    variants: +mpi
+    variants: [+mpi]
   hypre:
     variants: [+mpi~internal-superlu]
     providers:
@@ -75,24 +77,28 @@ packages:
       paraview@5.4.0-osmesa: paraview/5.4.0-osmesa
     variants: [+mpi, +osmesa, +python]
     buildable: False
+  parmetis:
+    variants: [build_type=Release]
   perl:
     paths:
       perl@5.16.3: /
     buildable: False
   petsc:
     variants: [+boost+hdf5+mpi]
-  python:
-    version: [3.5.1]
-    modules:
-      python@2.7.14: python/2.7.14
-      python@3.5.1: python/3.5.1
-    buildable: False
+#  python:
+#    version: [3.5.1]
+#    modules:
+#      python@2.7.14: python/2.7.14
+#      python@3.5.1: python/3.5.1
+#    buildable: False
   py-gnuplot:
     providers:
       blas: [netlib-lapack]
   py-numpy:
     providers:
       blas: [netlib-lapack]
+  qt:
+    variants: [+phonon+dbus]
   superlu-dist:
     version: [5.2.2]
     providers:
